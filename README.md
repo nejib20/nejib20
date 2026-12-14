@@ -16,13 +16,20 @@ For 15 years I ran my own fashion business, LOONA, as an international buyer and
 
 **Client website**: [EOLIYA Ingénierie](https://www.eoliya.com) (engineering consultancy).
 
+## Services through Saphir Céleste
+
+- **Software and apps**: design, development, publishing, hosting, operation and maintenance of software, mobile apps, websites, platforms and AI assistants.
+- **IT services**: consulting, custom builds, integration, data processing and management, and training.
+- **Testing and QA**: software testing, audits and acceptance testing for apps and systems.
+- **Cybersecurity** (new practice): security audits and consulting, authorized penetration testing and security assessments, vulnerability research and responsible disclosure, and safety and security evaluation of AI systems.
+
 ## AI tools
 
 I know the major model families well (Claude, GPT, Gemini, Grok and open models) and which one fits which task. I connect them to real tools through APIs and connectors, build assistants and automate business workflows. I can help a company choose these tools and integrate them into its products.
 
 ## Background
 
-- **Saphir Céleste**, Paris, founder, 2026 to present: mobile apps, websites, AI assistants, software testing and audits, cybersecurity.
+- **Saphir Céleste**, Paris, founder, 2026 to present: software, apps and AI assistants, IT services, testing and QA, and a new cybersecurity practice.
 - **LOONA**, Paris, women's fashion boutique, founder, 2011 to 2026. I handled international buying and designed my own collections, made from my samples and patterns, mostly near Florence and also in China, England, Germany and Spain.
 - **IPSSI** (IP-Formation), Lyon, engineering degree in computer science (*diplôme d'ingénieur*), full-stack development track, 2015 to 2017, completed while running LOONA, with a store manager handling day-to-day sales.
 - **CEF**, fashion design and pattern-making, 2011 to 2013.
@@ -38,6 +45,8 @@ Fashion runs in the family: my mother worked as a haute couture designer. The we
 Ingénieur full-stack et mobile à Paris, fondateur de Saphir Céleste. Je conçois et je développe des applications iOS, des plateformes web et des assistants IA, du modèle de données jusqu'à la soumission sur les stores.
 
 Pendant 15 ans, j'ai dirigé ma boutique de mode, LOONA, comme acheteur international et créateur des collections, et j'ai obtenu en parallèle mon diplôme d'ingénieur en informatique. Réalisations : Déclic (rencontres et amitié par sorties de groupe, iPhone et Apple Watch), KYA FIT (plateforme de coaching sportif pour une cliente), Talos (assistant IA de bureau pour artisans et TPE). Déclic a été soumise à l'App Store en décembre 2026.
+
+Saphir Céleste propose aussi du conseil informatique, des tests et audits de logiciels, et lance une activité de cybersécurité : audits, tests d'intrusion autorisés, recherche et signalement de vulnérabilités, évaluation de la sûreté et de la sécurité des systèmes d'IA.
 
 Ouvert à un poste d'ingénieur produit ou mobile et à des missions. Contact : contact@saphirceleste.com
 
